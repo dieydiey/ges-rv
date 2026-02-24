@@ -1,8 +1,39 @@
-import { ListDemandeRv } from "../features/private/models/demande.models";
+import { DemandeListeRvModel } from "../features/private/models/demande.model";
 
-export const DEMANDES_MOCK:ListDemandeRv[] = [
-    {id:1, date:'2024-07-10', heure:'10:00', typeConsultation:'Consultation Générale', specialite:'Généraliste', statut:'En Attente'},
-    {id:2, date:'2024-07-12', heure:'14:30', typeConsultation:'Consultation Spécialisée', specialite:'Cardiologie', statut:'Confirmée'},
-    {id:3, date:'2024-07-15', heure:'09:00', typeConsultation:'Consultation de Suivi', specialite:'Dermatologie', statut:'Annulée'}  
-]
-
+export const MOCK_DEMANDES :DemandeListeRvModel[] = [
+    {
+        id: 1,
+        dateDemande: '2024-06-01',
+        heure: '10:00',
+        statut: "En Attente",
+        specialite: "Cardiologie" 
+    },
+    {
+        id: 2,
+        dateDemande: '2024-06-02',
+        heure: '14:00',
+        statut: "Acceptée",
+        specialite: "Dermatologie"
+    },
+    {
+        id: 3,  
+        dateDemande: '2024-06-03',
+        heure: '09:00',
+        statut: "Refusée",
+        specialite: "Neurologie"
+    },
+     {
+        id: 4,
+        dateDemande: '2024-06-01',
+        heure: '16:00',
+        statut: "En Attente",
+        specialite: "Cardiologie" 
+    },
+     {
+        id: 5,
+        dateDemande: '2024-06-01',
+        heure: '15:00',
+        statut: "En Attente",
+        specialite: "Cardiologie" 
+    },
+];

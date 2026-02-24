@@ -1,5 +1,8 @@
-import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Component, signal } from '@angular/core';
+
+
+
 
 @Component({
   selector: 'app-root',
@@ -9,5 +12,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'projetrendezv';
+ readonly title = signal('ges-rdv');
 }

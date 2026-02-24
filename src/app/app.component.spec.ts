@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'projetrendezv' title`, () => {
+  it(`should have the 'ges-rdv' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('projetrendezv');
+    expect(app.title).toEqual('ges-rdv');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, projetrendezv');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, ges-rdv');
   });
 });

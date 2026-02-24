@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
+import { HeaderPublicComponent } from '../../layouts/public/header-public/header-public.component';
 import { RouterOutlet } from '@angular/router';
-import { PublicHeaderComponent } from '../../layout/public/public-header/public-header.component';
 
 @Component({
   selector: 'app-public',
-  standalone: true,
-  imports: [RouterOutlet, PublicHeaderComponent],
+   standalone: true,
+  imports: [HeaderPublicComponent,RouterOutlet],
   templateUrl: './public.component.html',
   styleUrl: './public.component.css'
 })

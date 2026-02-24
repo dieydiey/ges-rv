@@ -1,322 +1,201 @@
-<div class="rv">
-  <div class="page-header">
-    <h1>Mes Rendez-vous</h1>
-  </div>
+ <div class="container">
+        <h1 class="page-title">Mes Rendez-vous</h1>
+        
+        <!-- Rendez-vous à venir -->
+        <div class="card" style="margin-bottom: 2rem;">
+            <h2 class="card-title">
+                <i class="fas fa-calendar-check"></i>
+                Rendez-vous Confirmés
+            </h2>
+            <div class="appointment-list">
+                <!-- RV 1 -->
+                <div class="appointment-item">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Diallo Mamadou</span>
+                        <span class="appointment-time"><i class="far fa-clock"></i> 28 Jan 2026, 10:00</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-stethoscope"></i> Consultation générale</div>
+                    <div style="margin-top: 0.8rem; padding: 1rem; background: #e3f2fd; border-radius: 8px;">
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-map-marker-alt"></i> Adresse:</strong> 15 Avenue Cheikh Anta Diop, Dakar
+                        </div>
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-phone"></i> Téléphone:</strong> +221 33 825 12 34
+                        </div>
+                        <div>
+                            <strong><i class="fas fa-info-circle"></i> Instructions:</strong> Apporter les résultats d'analyses
+                        </div>
+                    </div>
+                    <div class="appointment-actions">
+                        <button class="btn btn-success">
+                            <i class="fas fa-check"></i> Confirmer présence
+                        </button>
+                        <button class="btn" style="background: #4facfe; color: white;">
+                            <i class="fas fa-edit"></i> Modifier
+                        </button>
+                        <button class="btn btn-danger">
+                            <i class="fas fa-times"></i> Annuler
+                        </button>
+                    </div>
+                </div>
 
-  <div class="controls">
-    <div class="filters">
-      <div class="filter-group">
-        <label for="status-filter">Filtrer par statut</label>
-        <select id="status-filter" class="filter-select">
-          <option value="all">Tous les statuts</option>
-          <option value="confirmed">Confirmés</option>
-          <option value="pending">En attente</option>
-          <option value="completed">Terminés</option>
-          <option value="cancelled">Annulés</option>
-        </select>
-      </div>
-      
-      <div class="filter-group">
-        <label for="type-filter">Filtrer par type</label>
-        <select id="type-filter" class="filter-select">
-          <option value="all">Tous les types</option>
-          <option value="consultation">Consultation</option>
-          <option value="urgence">Urgence</option>
-          <option value="suivi">Suivi</option>
-        </select>
-      </div>
-      
-      <button class="filter-btn">
-        <i class="fas fa-filter"></i>
-        Appliquer
-      </button>
-    </div>
-    
-    <div class="actions">
-      <button class="btn-primary" routerLink="/private/form-demande">
-        <i class="fas fa-plus"></i>
-        Nouveau rendez-vous
-      </button>
-    </div>
-  </div>
+                <!-- RV 2 -->
+                <div class="appointment-item">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Ndiaye Fatou</span>
+                        <span class="appointment-time"><i class="far fa-clock"></i> 30 Jan 2026, 14:30</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-tooth"></i> Dentiste - Contrôle</div>
+                    <div style="margin-top: 0.8rem; padding: 1rem; background: #e3f2fd; border-radius: 8px;">
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-map-marker-alt"></i> Adresse:</strong> Rue 10, Point E, Dakar
+                        </div>
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-phone"></i> Téléphone:</strong> +221 33 821 45 67
+                        </div>
+                        <div>
+                            <strong><i class="fas fa-info-circle"></i> Instructions:</strong> Contrôle de routine
+                        </div>
+                    </div>
+                    <div class="appointment-actions">
+                        <button class="btn btn-success">
+                            <i class="fas fa-check"></i> Confirmer présence
+                        </button>
+                        <button class="btn" style="background: #4facfe; color: white;">
+                            <i class="fas fa-edit"></i> Modifier
+                        </button>
+                        <button class="btn btn-danger">
+                            <i class="fas fa-times"></i> Annuler
+                        </button>
+                    </div>
+                </div>
 
-  
+                <!-- RV 3 -->
+                <div class="appointment-item">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Sow Ibrahima</span>
+                        <span class="appointment-time"><i class="far fa-clock"></i> 02 Fév 2026, 09:15</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-eye"></i> Ophtalmologue - Examen de vue</div>
+                    <div style="margin-top: 0.8rem; padding: 1rem; background: #e3f2fd; border-radius: 8px;">
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-map-marker-alt"></i> Adresse:</strong> Boulevard de la République, Immeuble Fahd
+                        </div>
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-phone"></i> Téléphone:</strong> +221 33 889 23 45
+                        </div>
+                        <div>
+                            <strong><i class="fas fa-info-circle"></i> Instructions:</strong> Examen complet de la vue
+                        </div>
+                    </div>
+                    <div class="appointment-actions">
+                        <button class="btn btn-success">
+                            <i class="fas fa-check"></i> Confirmer présence
+                        </button>
+                        <button class="btn" style="background: #4facfe; color: white;">
+                            <i class="fas fa-edit"></i> Modifier
+                        </button>
+                        <button class="btn btn-danger">
+                            <i class="fas fa-times"></i> Annuler
+                        </button>
+                    </div>
+                </div>
 
-  <!-- Tableau des rendez-vous -->
-  <div class="table-container">
-    <div class="table-responsive">
-      <table class="rdv-table">
-        <thead>
-          <tr>
-            <th>
-              <div class="table-header">
-                <span>Date</span>
-                <button class="sort-btn">
-                  <i class="fas fa-sort"></i>
-                </button>
-              </div>
-            </th>
-            <th>
-              <div class="table-header">
-                <span>Heure</span>
-                <button class="sort-btn">
-                  <i class="fas fa-sort"></i>
-                </button>
-              </div>
-            </th>
-            <th>Type</th>
-            <th>Médecin/Service</th>
-            <th>Spécialité</th>
-            <th>Statut</th>
-            <th class="text-center">Actions</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>
-              <div class="date-cell">
-                <span class="date-day">15</span>
-                <span class="date-month">Jan</span>
-                <span class="date-year">2026</span>
-              </div>
-            </td>
-            <td>
-              <div class="time-cell">
-                <i class="fas fa-clock"></i>
-                <span>10:30</span>
-              </div>
-            </td>
-            <td>
-              <span class="type-badge consultation">Consultation</span>
-            </td>
-            <td>
-              <div class="doctor-cell">
-                <div class="doctor-name">Dr. Fatou Ndiaye</div>
-                <div class="doctor-info">Cabinet A, Étage 2</div>
-              </div>
-            </td>
-            <td>Médecine générale</td>
-            <td>
-              <span class="status-badge confirmed">Confirmé</span>
-            </td>
-            <td>
-              <div class="action-buttons">
-                <button class="btn-icon" title="Voir détails" routerLink="/private/rdv-details">
-                  <i class="fas fa-eye"></i>
-                </button>
-                <button class="btn-icon" title="Ordonnance">
-                  <i class="fas fa-file-prescription"></i>
-                </button>
-                <button class="btn-icon danger" title="Annuler">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-            </td>
-          </tr>
-          
-          <tr>
-            <td>
-              <div class="date-cell">
-                <span class="date-day">20</span>
-                <span class="date-month">Jan</span>
-                <span class="date-year">2026</span>
-              </div>
-            </td>
-            <td>
-              <div class="time-cell">
-                <i class="fas fa-clock"></i>
-                <span>14:00</span>
-              </div>
-            </td>
-            <td>
-              <span class="type-badge suivi">Suivi</span>
-            </td>
-            <td>
-              <div class="doctor-cell">
-                <div class="doctor-name">Dr. Mamadou Sow</div>
-                <div class="doctor-info">Cabinet B, Étage 1</div>
-              </div>
-            </td>
-            <td>Médecine générale</td>
-            <td>
-              <span class="status-badge confirmed">Confirmé</span>
-            </td>
-            <td>
-              <div class="action-buttons">
-                <button class="btn-icon" title="Voir détails" routerLink="/private/rdv-details">
-                  <i class="fas fa-eye"></i>
-                </button>
-                <button class="btn-icon" title="Ordonnance">
-                  <i class="fas fa-file-prescription"></i>
-                </button>
-                <button class="btn-icon danger" title="Annuler">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-            </td>
-          </tr>
-          
-          <tr>
-            <td>
-              <div class="date-cell">
-                <span class="date-day">25</span>
-                <span class="date-month">Jan</span>
-                <span class="date-year">2026</span>
-              </div>
-            </td>
-            <td>
-              <div class="time-cell">
-                <i class="fas fa-clock"></i>
-                <span>09:00</span>
-              </div>
-            </td>
-            <td>
-              <span class="type-badge examen">Examen</span>
-            </td>
-            <td>
-              <div class="doctor-cell">
-                <div class="doctor-name">Laboratoire Central</div>
-                <div class="doctor-info">Bâtiment C, RDC</div>
-              </div>
-            </td>
-            <td>Prise de sang</td>
-            <td>
-              <span class="status-badge pending">En attente</span>
-            </td>
-            <td>
-              <div class="action-buttons">
-                <button class="btn-icon" title="Voir détails" routerLink="/private/rdv-details">
-                  <i class="fas fa-eye"></i>
-                </button>
-                <button class="btn-icon" title="Ordonnance">
-                  <i class="fas fa-file-prescription"></i>
-                </button>
-                <button class="btn-icon danger" title="Annuler">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-            </td>
-          </tr>
-          
-          <tr>
-            <td>
-              <div class="date-cell">
-                <span class="date-day">10</span>
-                <span class="date-month">Fév</span>
-                <span class="date-year">2026</span>
-              </div>
-            </td>
-            <td>
-              <div class="time-cell">
-                <i class="fas fa-clock"></i>
-                <span>11:15</span>
-              </div>
-            </td>
-            <td>
-              <span class="type-badge urgence">Urgence</span>
-            </td>
-            <td>
-              <div class="doctor-cell">
-                <div class="doctor-name">Dr. Aissatou Diallo</div>
-                <div class="doctor-info">Urgences, Bloc 3</div>
-              </div>
-            </td>
-            <td>Cardiologie</td>
-            <td>
-              <span class="status-badge completed">Terminé</span>
-            </td>
-            <td>
-              <div class="action-buttons">
-                <button class="btn-icon" title="Voir détails" routerLink="/private/rdv-details">
-                  <i class="fas fa-eye"></i>
-                </button>
-                <button class="btn-icon" title="Ordonnance">
-                  <i class="fas fa-file-prescription"></i>
-                </button>
-                <button class="btn-icon" title="Télécharger rapport">
-                  <i class="fas fa-download"></i>
-                </button>
-              </div>
-            </td>
-          </tr>
-          
-          <tr>
-            <td>
-              <div class="date-cell">
-                <span class="date-day">28</span>
-                <span class="date-month">Jan</span>
-                <span class="date-year">2026</span>
-              </div>
-            </td>
-            <td>
-              <div class="time-cell">
-                <i class="fas fa-clock"></i>
-                <span>16:30</span>
-              </div>
-            </td>
-            <td>
-              <span class="type-badge consultation">Consultation</span>
-            </td>
-            <td>
-              <div class="doctor-cell">
-                <div class="doctor-name">Dr. Oumar Kane</div>
-                <div class="doctor-info">Cabinet D, Étage 3</div>
-              </div>
-            </td>
-            <td>Dermatologie</td>
-            <td>
-              <span class="status-badge cancelled">Annulé</span>
-            </td>
-            <td>
-              <div class="action-buttons">
-                <button class="btn-icon" title="Voir détails" routerLink="/private/rdv-details">
-                  <i class="fas fa-eye"></i>
-                </button>
-                <button class="btn-icon" title="Reprendre RDV">
-                  <i class="fas fa-redo"></i>
-                </button>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
+                <!-- RV 4 -->
+                <div class="appointment-item">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Thiam Khadija</span>
+                        <span class="appointment-time"><i class="far fa-clock"></i> 05 Fév 2026, 15:00</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-baby"></i> Pédiatre - Vaccination</div>
+                    <div style="margin-top: 0.8rem; padding: 1rem; background: #e3f2fd; border-radius: 8px;">
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-map-marker-alt"></i> Adresse:</strong> Avenue Bourguiba, Plateau
+                        </div>
+                        <div style="margin-bottom: 0.5rem;">
+                            <strong><i class="fas fa-phone"></i> Téléphone:</strong> +221 33 842 67 89
+                        </div>
+                        <div>
+                            <strong><i class="fas fa-info-circle"></i> Instructions:</strong> Apporter le carnet de vaccination
+                        </div>
+                    </div>
+                    <div class="appointment-actions">
+                        <button class="btn btn-success">
+                            <i class="fas fa-check"></i> Confirmer présence
+                        </button>
+                        <button class="btn" style="background: #4facfe; color: white;">
+                            <i class="fas fa-edit"></i> Modifier
+                        </button>
+                        <button class="btn btn-danger">
+                            <i class="fas fa-times"></i> Annuler
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-  <!-- Pagination -->
-  <div class="pagination-container">
-    <div class="pagination-info">
-      Affichage de <strong>1-5</strong> sur <strong>24</strong> rendez-vous
+        <!-- Historique -->
+        <div class="card">
+            <h2 class="card-title">
+                <i class="fas fa-history"></i>
+                Historique des Rendez-vous
+            </h2>
+            <div class="appointment-list">
+                <!-- RV passé 1 -->
+                <div class="appointment-item" style="opacity: 0.7; border-left-color: #999;">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Diop Mariama</span>
+                        <span class="appointment-time" style="color: #999;"><i class="far fa-clock"></i> 15 Jan 2026, 11:00</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-pills"></i> Généraliste - Prescription</div>
+                    <div style="margin-top: 0.8rem;">
+                        <span class="status-badge status-completed">
+                            <i class="fas fa-check-circle"></i> Complété
+                        </span>
+                    </div>
+                </div>
+
+                <!-- RV passé 2 -->
+                <div class="appointment-item" style="opacity: 0.7; border-left-color: #999;">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Sarr Moussa</span>
+                        <span class="appointment-time" style="color: #999;"><i class="far fa-clock"></i> 08 Jan 2026, 16:00</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-syringe"></i> Vaccination annuelle</div>
+                    <div style="margin-top: 0.8rem;">
+                        <span class="status-badge status-completed">
+                            <i class="fas fa-check-circle"></i> Complété
+                        </span>
+                    </div>
+                </div>
+
+                <!-- RV passé 3 -->
+                <div class="appointment-item" style="opacity: 0.7; border-left-color: #999;">
+                    <div class="appointment-header">
+                        <span class="appointment-doctor"><i class="fas fa-user-md"></i> Dr. Fall Aminata</span>
+                        <span class="appointment-time" style="color: #999;"><i class="far fa-clock"></i> 20 Déc 2025, 10:30</span>
+                    </div>
+                    <div class="appointment-type"><i class="fas fa-heart"></i> Cardiologue - Bilan</div>
+                    <div style="margin-top: 0.8rem;">
+                        <span class="status-badge status-completed">
+                            <i class="fas fa-check-circle"></i> Complété
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rappels -->
+        <div class="card" style="margin-top: 2rem; background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%); color: white;">
+            <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fas fa-bell"></i> Rappels importants
+            </h3>
+            <ul style="line-height: 1.8; padding-left: 1.5rem;">
+                <li>Arrivez 10 minutes avant l'heure de votre rendez-vous</li>
+                <li>Pensez à apporter votre carte vitale et mutuelle</li>
+                <li>N'oubliez pas vos anciennes ordonnances et résultats d'examens</li>
+                <li>En cas d'empêchement, annulez au moins 24h à l'avance</li>
+                <li>Vous recevrez un SMS de rappel 24h avant votre RV</li>
+            </ul>
+        </div>
     </div>
-    
-    <div class="pagination-controls">
-      <button class="pagination-btn" [disabled]="true">
-        <i class="fas fa-chevron-left"></i>
-      </button>
-      
-      <div class="pagination-pages">
-        <button class="page-btn active">1</button>
-        <button class="page-btn">2</button>
-        <button class="page-btn">3</button>
-        <button class="page-btn">4</button>
-        <button class="page-btn">5</button>
-        <span class="pagination-ellipsis">...</span>
-        <button class="page-btn">8</button>
-      </div>
-      
-      <button class="pagination-btn">
-        <i class="fas fa-chevron-right"></i>
-      </button>
-    </div>
-    
-    <div class="pagination-size">
-      <label for="page-size">Afficher :</label>
-      <select id="page-size" class="size-select">
-        <option value="5">5</option>
-        <option value="10" selected>10</option>
-        <option value="20">20</option>
-        <option value="50">50</option>
-      </select>
-    </div>
-  </div>
-</div>
